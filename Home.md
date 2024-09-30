@@ -29,13 +29,13 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 Requisitos técnicos do tech challenge fase 3
 
 1. Implementar um API Gateway e um function serverless para autenticar o cliente com base no CPF:
-1. * Integrar ao sistema de autenticação para identificar o cliente.
+* Integrar ao sistema de autenticação para identificar o cliente.
 
 2. Implementar as melhores práticas de CI/CD para a aplicação, segregando os códigos em repositórios, por exemplo:
-1. * repositório para o Lambda.
-1. * repositório para sua infra Kubernetes com Terraform.
-1. * repositório para sua infra banco de dados gerenciaveis com Terraform.
-1. * repositório para sua aplicação que é executada no Kubernetes.
+* repositório para o Lambda.
+* repositório para sua infra Kubernetes com Terraform.
+* repositório para sua infra banco de dados gerenciaveis com Terraform.
+* repositório para sua aplicação que é executada no Kubernetes.
 
 3. Os repositórios devem fazer deploy automatizado na conta da nuvem utilizando actions. As branchs main/master devem ser protegidas não permitindo commits direto. Sempre utilize pull request.
 
