@@ -26,7 +26,7 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
   * Acompanhar os pedidos em andamento (Estabelecimento) e o tempo de espera
 
 ***
-Requisitos técnicos do tech challenge fase 3
+## Requisitos técnicos do tech challenge fase 3
 
 1. Implementar um API Gateway e um function serverless para autenticar o cliente com base no CPF:
     * Integrar ao sistema de autenticação para identificar o cliente.
